@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>안녕, 보담보담 · 링크</title>
 <meta name="description" content="당신의 하루에 다정한 쓰임을 더합니다. 스마트스토어 · 숨고 · 당근 · 인스타그램 · 이메일 문의를 한곳에서.">
-<meta name="theme-color" content="#FAF7F2">
+<meta name="theme-color" content="#f6f7f9">
 <meta name="color-scheme" content="light">
 
 <!-- Open Graph / 공유 카드 -->
@@ -33,13 +33,13 @@
 
 <style>
   :root {
-    --ivory: #FAF7F2;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --line: #e5e7eb;
     --ink: #111111;
-    --terra: #C87D55;
-    --hair: #B8A896;
-    --sub: #5F574F;
-    --sub-2: #8A8074;
-    --card: #FFFFFF;
+    --sub: #6b7280;
+    --muted: #9ca3af;
+    --pressed: #f3f4f6;
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -50,7 +50,7 @@
     margin: 0;
     min-height: 100vh;
     min-height: 100svh;
-    background: var(--ivory);
+    background: var(--bg);
     color: var(--ink);
     font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
       "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
@@ -64,11 +64,11 @@
 
   .page {
     width: 100%;
-    max-width: 520px;
+    max-width: 480px;
     min-height: 100vh;
     min-height: 100svh;
     margin: 0 auto;
-    padding: 38px 20px 30px;
+    padding: 18px 14px 16px;
     display: flex;
     flex-direction: column;
   }
@@ -83,15 +83,14 @@
 
   .hero__logo {
     display: block;
-    width: 108px;
+    width: 44px;
     height: auto;
-    /* SVG 원본은 1179×1347 */
     aspect-ratio: 1179 / 1347;
   }
 
   .hero__title {
-    margin: 14px 0 0;
-    font-size: 28px;
+    margin: 6px 0 0;
+    font-size: 20px;
     font-weight: 800;
     line-height: 1.22;
     letter-spacing: -0.025em;
@@ -99,51 +98,43 @@
   }
 
   .hero__tagline {
-    margin: 8px 0 0;
-    font-size: 14.5px;
-    font-weight: 500;
+    margin: 3px 0 0;
+    font-size: 12.5px;
+    font-weight: 400;
     line-height: 1.5;
-    letter-spacing: -0.012em;
+    letter-spacing: -0.01em;
     color: var(--sub);
   }
 
-  .hero__mark {
-    width: 24px;
-    height: 2px;
-    margin-top: 20px;
-    border-radius: 2px;
-    background: var(--terra);
-  }
-
-  /* ── 신상품 ───────────────────────────── */
+  /* ── 판매 상품 ───────────────────────── */
   .pick {
-    margin-top: 22px;
+    margin-top: 12px;
     display: grid;
-    gap: 10px;
+    gap: 6px;
   }
 
   .pick__card {
     display: flex;
     align-items: center;
-    gap: 13px;
-    padding: 11px 13px 11px 11px;
+    gap: 10px;
+    padding: 6px 10px 6px 6px;
     background: var(--card);
-    border: 1px solid rgba(200, 125, 85, 0.55);
-    border-radius: 12px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
     color: var(--ink);
     text-decoration: none;
-    -webkit-tap-highlight-color: rgba(200, 125, 85, 0.12);
+    -webkit-tap-highlight-color: rgba(17, 17, 17, 0.06);
     transition: border-color 0.16s ease, background-color 0.16s ease;
   }
 
   .pick__img {
     flex: none;
     display: block;
-    width: 84px;
-    height: 84px;
-    border-radius: 9px;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
     object-fit: cover;
-    background: #FBF7F0;
+    background: #faf7f2;
   }
 
   .pick__txt {
@@ -151,91 +142,78 @@
     min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 2px;
-  }
-
-  .pick__eyebrow {
-    font-size: 10.5px;
-    font-weight: 700;
-    line-height: 1.45;
-    letter-spacing: 0.07em;
-    color: var(--terra);
+    gap: 1px;
   }
 
   .pick__name {
-    font-size: 17.5px;
-    font-weight: 800;
-    line-height: 1.3;
-    letter-spacing: -0.02em;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
     color: var(--ink);
-  }
-
-  .pick__meta {
-    font-size: 12.5px;
-    line-height: 1.4;
-    letter-spacing: -0.005em;
-    color: var(--sub-2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .pick__price {
-    margin-top: 2px;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    color: var(--ink);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.005em;
+    color: var(--sub);
   }
 
   .pick__arrow {
     flex: none;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1;
-    color: var(--terra);
-    transition: transform 0.16s ease;
+    color: var(--muted);
+    transition: transform 0.16s ease, color 0.16s ease;
   }
 
   @media (hover: hover) {
     .pick__card:hover {
-      border-color: var(--terra);
-      background: #FFFFFF;
+      border-color: #d1d5db;
     }
-    .pick__card:hover .pick__arrow { transform: translateX(3px); }
+    .pick__card:hover .pick__arrow { color: var(--ink); transform: translateX(2px); }
   }
 
-  .pick__card:active { background: #F4EEE5; }
+  .pick__card:active { background: var(--pressed); }
 
   .pick__card:focus-visible {
-    outline: 2px solid var(--terra);
+    outline: 2px solid var(--ink);
     outline-offset: 2px;
   }
 
   /* ── 링크 버튼 ────────────────────────── */
   .links {
-    margin-top: 22px;
+    margin-top: 12px;
     display: grid;
-    gap: 10px;
+    gap: 6px;
   }
 
   .card {
     display: flex;
     align-items: center;
-    gap: 13px;
-    min-height: 72px;
-    padding: 14px 16px;
+    gap: 10px;
+    min-height: 47px;
+    padding: 7px 11px;
     background: var(--card);
-    border: 1px solid rgba(184, 168, 150, 0.55);
-    border-radius: 12px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
     color: var(--ink);
     text-decoration: none;
-    -webkit-tap-highlight-color: rgba(200, 125, 85, 0.12);
+    -webkit-tap-highlight-color: rgba(17, 17, 17, 0.06);
     transition: border-color 0.16s ease, background-color 0.16s ease;
   }
 
   .card__icon {
     flex: none;
     display: block;
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
     object-fit: cover;
   }
 
@@ -244,98 +222,89 @@
     min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: 1px;
   }
 
   .card__name {
-    font-size: 16.5px;
-    font-weight: 700;
+    font-size: 14px;
+    font-weight: 600;
     line-height: 1.3;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.012em;
     color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .card__desc {
-    font-size: 13px;
+    font-size: 11.5px;
     font-weight: 400;
-    line-height: 1.4;
+    line-height: 1.35;
     letter-spacing: -0.005em;
-    color: var(--sub-2);
+    color: var(--sub);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .card__arrow {
     flex: none;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1;
-    color: var(--terra);
-    transition: transform 0.16s ease;
+    color: var(--muted);
+    transition: transform 0.16s ease, color 0.16s ease;
   }
 
   @media (hover: hover) {
     .card:hover {
-      border-color: var(--terra);
-      background: #FFFFFF;
+      border-color: #d1d5db;
     }
-    .card:hover .card__arrow { transform: translateX(3px); }
+    .card:hover .card__arrow { color: var(--ink); transform: translateX(2px); }
   }
 
-  .card:active { background: #F4EEE5; }
+  .card:active { background: var(--pressed); }
 
   .card:focus-visible {
-    outline: 2px solid var(--terra);
+    outline: 2px solid var(--ink);
     outline-offset: 2px;
   }
 
   /* ── 하단 ─────────────────────────────── */
   .foot {
-    margin-top: 22px;
-    padding-top: 15px;
-    border-top: 1px solid rgba(184, 168, 150, 0.7);
-    text-align: center;
+    margin-top: auto;
+    padding-top: 12px;
   }
 
-  .foot__info {
+  .foot__note {
     margin: 0;
-    font-size: 12.5px;
-    font-weight: 500;
-    line-height: 1.55;
-    letter-spacing: -0.01em;
-    color: var(--sub);
-  }
-
-  .foot__give {
-    margin: 5px 0 0;
-    font-size: 12.5px;
+    text-align: center;
+    font-size: 11px;
     font-weight: 400;
     line-height: 1.55;
-    letter-spacing: -0.01em;
-    color: var(--sub-2);
+    letter-spacing: -0.005em;
+    color: var(--sub);
   }
 
   /* ── 데스크톱 ─────────────────────────── */
   @media (min-width: 640px) {
     .page {
-      max-width: 520px;
-      justify-content: center;
-      padding: 44px 24px;
+      padding: 34px 24px 28px;
     }
-    .hero__logo { width: 128px; }
-    .hero__title { margin-top: 16px; font-size: 31px; }
-    .hero__tagline { margin-top: 9px; font-size: 15.5px; }
-    .hero__mark { margin-top: 22px; }
-    .pick { margin-top: 24px; }
-    .pick__card { padding: 13px 16px 13px 13px; gap: 15px; }
-    .pick__img { width: 92px; height: 92px; border-radius: 10px; }
-    .pick__name { font-size: 18px; }
-    .pick__meta { font-size: 13px; }
-    .pick__price { font-size: 14.5px; }
-    .links { margin-top: 24px; gap: 11px; }
-    .card { min-height: 78px; padding: 16px 18px; gap: 14px; }
-    .card__icon { width: 32px; height: 32px; border-radius: 9px; }
-    .card__name { font-size: 17px; }
-    .card__desc { font-size: 13.5px; }
-    .foot { margin-top: 26px; padding-top: 17px; }
-    .foot__info, .foot__give { font-size: 13px; }
+    .hero__logo { width: 60px; }
+    .hero__title { margin-top: 10px; font-size: 23px; }
+    .hero__tagline { margin-top: 5px; font-size: 13.5px; }
+    .pick { margin-top: 20px; gap: 8px; }
+    .pick__card { padding: 8px 14px 8px 8px; gap: 13px; }
+    .pick__img { width: 62px; height: 62px; border-radius: 10px; }
+    .pick__name { font-size: 15.5px; }
+    .pick__price { font-size: 14px; }
+    .links { margin-top: 16px; gap: 8px; }
+    .card { min-height: 56px; padding: 10px 15px; gap: 12px; }
+    .card__icon { width: 28px; height: 28px; border-radius: 7px; }
+    .card__name { font-size: 15px; }
+    .card__desc { font-size: 12.5px; }
+    .foot { margin-top: 20px; padding-top: 16px; }
+    .foot__note { font-size: 12px; }
   }
 </style>
 </head>
@@ -345,116 +314,104 @@
       <img class="hero__logo" src="./assets/hi-bdbd.svg" alt="안녕 보담보담 Hi BDBD 일러스트 로고" width="1179" height="1347">
       <h1 class="hero__title">안녕, 보담보담</h1>
       <p class="hero__tagline">당신의 하루에 다정한 쓰임을 더합니다.</p>
-      <span class="hero__mark" aria-hidden="true"></span>
     </header>
 
     <section class="pick" aria-label="판매 상품">
       <a class="pick__card" href="https://smartstore.naver.com/hibodambodam/products/13967029181" target="_blank" rel="noopener">
-        <img class="pick__img" src="./assets/product-08-red-sheep.jpg" alt="2027 정미년 붉은 양 행운 키링 세트 썸네일" width="92" height="92">
+        <img class="pick__img" src="./assets/product-08-red-sheep.jpg" alt="붉은 양 행운 키링" width="50" height="50" loading="lazy">
         <span class="pick__txt">
-          <span class="pick__eyebrow">NEW · 2027 정미년 SPECIAL GIFT</span>
           <span class="pick__name">붉은 양 행운 키링</span>
-          <span class="pick__meta">양 본체 + 2027 참 + 금속 키링</span>
           <span class="pick__price">11,900원</span>
         </span>
-        <span class="pick__arrow" aria-hidden="true">→</span>
+        <span class="pick__arrow" aria-hidden="true">›</span>
       </a>
       <a class="pick__card" href="https://smartstore.naver.com/hibodambodam/products/13967075657" target="_blank" rel="noopener">
-        <img class="pick__img" src="./assets/product-06-carrier-nametag.jpg" alt="맞춤 제작 D자형 3D 캐리어 네임택 썸네일" width="92" height="92">
+        <img class="pick__img" src="./assets/product-06-carrier-nametag.jpg" alt="캐리어 네임택" width="50" height="50" loading="lazy">
         <span class="pick__txt">
-          <span class="pick__eyebrow">NEW · CARRIER NAME TAG</span>
           <span class="pick__name">캐리어 네임택</span>
-          <span class="pick__meta">D자형 74 × 34mm · 2색 입체</span>
           <span class="pick__price">9,900원</span>
         </span>
-        <span class="pick__arrow" aria-hidden="true">→</span>
+        <span class="pick__arrow" aria-hidden="true">›</span>
       </a>
       <a class="pick__card" href="https://smartstore.naver.com/hibodambodam/products/13966831118" target="_blank" rel="noopener">
-        <img class="pick__img" src="./assets/product-04-wall-light.jpg" alt="그림과 문구를 담은 벽걸이 LED 내부 조명 무드등 썸네일" width="92" height="92">
+        <img class="pick__img" src="./assets/product-04-wall-light.jpg" alt="내부 조명 무드등" width="50" height="50" loading="lazy">
         <span class="pick__txt">
-          <span class="pick__eyebrow">NEW · WALL LIGHT</span>
           <span class="pick__name">내부 조명 무드등</span>
-          <span class="pick__meta">소형 13 · 중형 17 · 대형 23cm</span>
           <span class="pick__price">59,000원~</span>
         </span>
-        <span class="pick__arrow" aria-hidden="true">→</span>
+        <span class="pick__arrow" aria-hidden="true">›</span>
       </a>
       <a class="pick__card" href="https://smartstore.naver.com/hibodambodam/products/13966839987" target="_blank" rel="noopener">
-        <img class="pick__img" src="./assets/product-05-nameplate-keyring.jpg" alt="문구와 이름을 새기는 맞춤 명패 · 키링 썸네일" width="92" height="92">
+        <img class="pick__img" src="./assets/product-05-nameplate-keyring.jpg" alt="명패 · 키링" width="50" height="50" loading="lazy">
         <span class="pick__txt">
-          <span class="pick__eyebrow">NEW · NAME PLATE · KEYRING</span>
           <span class="pick__name">명패 · 키링</span>
-          <span class="pick__meta">네임 키링 · 탁상 명패 · 문패</span>
           <span class="pick__price">8,900원~</span>
         </span>
-        <span class="pick__arrow" aria-hidden="true">→</span>
+        <span class="pick__arrow" aria-hidden="true">›</span>
       </a>
       <a class="pick__card" href="https://smartstore.naver.com/hibodambodam/products/13966798951" target="_blank" rel="noopener">
-        <img class="pick__img" src="./assets/product-03-pet-id-tag.jpg" alt="강아지 · 고양이 반려동물 인식표 썸네일" width="92" height="92">
+        <img class="pick__img" src="./assets/product-03-pet-id-tag.jpg" alt="반려동물 인식표" width="50" height="50" loading="lazy">
         <span class="pick__txt">
-          <span class="pick__eyebrow">NEW · PET ID TAG</span>
           <span class="pick__name">반려동물 인식표</span>
-          <span class="pick__meta">강아지 · 고양이 · S · M · L</span>
           <span class="pick__price">9,900원~</span>
         </span>
-        <span class="pick__arrow" aria-hidden="true">→</span>
+        <span class="pick__arrow" aria-hidden="true">›</span>
       </a>
     </section>
 
     <nav class="links" aria-label="안녕, 보담보담 채널">
       <a class="card" href="https://smartstore.naver.com/hibodambodam" target="_blank" rel="noopener">
-        <img class="card__icon" src="./assets/icon-smartstore.png" alt="" width="30" height="30">
+        <img class="card__icon" src="./assets/icon-smartstore.png" alt="" width="24" height="24">
         <span class="card__txt">
           <span class="card__name">네이버 스마트스토어</span>
           <span class="card__desc">디자인 소품 · 맞춤 제작 주문</span>
         </span>
-        <span class="card__arrow" aria-hidden="true">→</span>
+        <span class="card__arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="card" href="https://soomgo.com/profile/users/13380354" target="_blank" rel="noopener">
-        <img class="card__icon" src="./assets/icon-soomgo.png" alt="" width="30" height="30">
+        <img class="card__icon" src="./assets/icon-soomgo.png" alt="" width="24" height="24">
         <span class="card__txt">
           <span class="card__name">숨고 3D프린팅 견적 문의</span>
           <span class="card__desc">1개 소량부터 대량 맞춤 제작</span>
         </span>
-        <span class="card__arrow" aria-hidden="true">→</span>
+        <span class="card__arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="card" href="https://www.daangn.com/kr/local-profile/x8nb35tctvst/" target="_blank" rel="noopener">
-        <img class="card__icon" src="./assets/icon-daangn.png" alt="" width="30" height="30">
+        <img class="card__icon" src="./assets/icon-daangn.png" alt="" width="24" height="24">
         <span class="card__txt">
           <span class="card__name">당근 비즈프로필</span>
           <span class="card__desc">동네 3D프린팅 문의</span>
         </span>
-        <span class="card__arrow" aria-hidden="true">→</span>
+        <span class="card__arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="card" href="https://www.instagram.com/hi_bodambodam/" target="_blank" rel="noopener">
-        <img class="card__icon" src="./assets/icon-instagram.png" alt="" width="30" height="30">
+        <img class="card__icon" src="./assets/icon-instagram.png" alt="" width="24" height="24">
         <span class="card__txt">
           <span class="card__name">인스타그램 @hi_bodambodam</span>
           <span class="card__desc">작업 안내 · DM 상담</span>
         </span>
-        <span class="card__arrow" aria-hidden="true">→</span>
+        <span class="card__arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="card" href="mailto:bodambodam0224@gmail.com">
-        <svg class="card__icon" viewBox="0 0 32 32" width="30" height="30" role="img" aria-label="이메일">
-          <rect width="32" height="32" rx="8" fill="#C87D55"/>
-          <rect x="7.25" y="10.25" width="17.5" height="11.5" rx="1.8" fill="none" stroke="#FAF7F2" stroke-width="1.7"/>
-          <path d="M7.9 11.2 16 17.35 24.1 11.2" fill="none" stroke="#FAF7F2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <svg class="card__icon" viewBox="0 0 32 32" width="24" height="24" role="img" aria-label="이메일">
+          <rect width="32" height="32" rx="8" fill="#111111"/>
+          <rect x="7.25" y="10.25" width="17.5" height="11.5" rx="1.8" fill="none" stroke="#ffffff" stroke-width="1.7"/>
+          <path d="M7.9 11.2 16 17.35 24.1 11.2" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <span class="card__txt">
           <span class="card__name">이메일 문의 · 도면 전달</span>
           <span class="card__desc">STL / 3MF 파일 · 대량 문의</span>
         </span>
-        <span class="card__arrow" aria-hidden="true">→</span>
+        <span class="card__arrow" aria-hidden="true">›</span>
       </a>
     </nav>
 
     <footer class="foot">
-      <p class="foot__info">제작·발송 영업일 기준 4일 이내</p>
-      <p class="foot__give">매월 판매 수익의 10%는 유기동물 보호센터와 함께해요.</p>
+      <p class="foot__note">제작·발송 영업일 기준 4일 이내 · 매월 판매 수익의 10%는 유기동물 보호센터와 함께해요.</p>
     </footer>
   </div>
 </body>

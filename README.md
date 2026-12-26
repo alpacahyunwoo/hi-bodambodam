@@ -9,6 +9,7 @@
 
 - 링크·문구·색은 모두 `index.html` 안에 있습니다.
   - 링크 버튼: `<nav class="links">` 안의 `<a class="card">` (현재 5개 — 스마트스토어 · 숨고 · 당근 · 인스타그램 · 이메일)
-  - 색: `<style>` 맨 위 `:root` (`--ivory #FAF7F2`, `--ink #111111`, `--terra #C87D55`, `--hair #B8A896`)
+  - 색: `<style>` 맨 위 `:root` (`--bg #f6f7f9`, `--card #ffffff`, `--line #e5e7eb`, `--ink #111111`, `--sub #6b7280`)
+- 상품 썸네일(`assets/product-*.jpg`)은 글자 없는 480×480 제품 사진입니다.
 - 공유 카드(`og.png`)는 1200×630 이미지입니다. 문구를 바꾸면 이미지도 함께 바꿉니다.
 - `main` 브랜치에 푸시하면 GitHub Pages(Deploy from a branch · main · `/`)가 1~2분 안에 반영합니다.
