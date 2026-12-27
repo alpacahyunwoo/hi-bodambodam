@@ -10,7 +10,7 @@
 ## 수정할 때
 
 - 링크·문구·색은 모두 `index.html` 안에 있습니다.
-  - 상품 카드: `<div class="goods">` 안의 `<a class="goods__item">` (붉은 양 행운 키링 · 캐리어 네임택 · 네임 키링 · 맞춤 명패 · 내부 조명 무드등 · 반려동물 인식표)
+  - 상품 카드: `<div class="goods">` 안의 `<a class="goods__item">` (붉은 양 행운 키링 · 캐리어 네임택 · 네임 키링 · 초슬림 인식표 · 기본형 인식표 · 알약형 인식표)
   - 링크 버튼: `<nav class="links">` 안의 `<a class="link">` (스마트스토어 · 숨고 · 당근 · 인스타그램 · 이메일)
   - 색: `<style>` 맨 위 `:root` (`--page #f5f2ed`, `--card #ffffff`, `--ink #1b1916`, `--sub #756d63`, `--accent #b4583c`)
 - 상품 썸네일(`assets/product-*.jpg`)은 글자 없는 600×600 제품 사진입니다. 배송비 문구는 페이지 어디에도 넣지 않습니다.
